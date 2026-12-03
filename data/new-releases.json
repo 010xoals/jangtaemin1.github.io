@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-01T19:37:39.754Z",
+  "generated_at": "2026-12-03T00:46:07.612Z",
   "range": {
-    "start": "2026-11-26",
-    "end": "2026-12-02"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
   "items": [
+    {
+      "id": "bd378911-6f20-4841-b1aa-cd8ec01b65ce",
+      "title": "Heads Will Roll (2012 version)",
+      "artist": "Lagrima Negra",
+      "release_date": "2026-12-03",
+      "country_code": "OTHER",
+      "country_name": "BR",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/bd378911-6f20-4841-b1aa-cd8ec01b65ce",
+      "video_id": null,
+      "video_checked_at": "2026-12-03T00:46:05.023Z"
+    },
+    {
+      "id": "31fe39cd-2292-4fef-9564-e947ba28014b",
+      "title": "シュガーソルト / ハイメンテナンスガール",
+      "artist": "オーイシマサヨシ",
+      "release_date": "2026-12-02",
+      "country_code": "JP",
+      "country_name": "JP",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/31fe39cd-2292-4fef-9564-e947ba28014b",
+      "video_id": null,
+      "video_checked_at": "2026-12-03T00:46:04.491Z"
+    },
     {
       "id": "622a1037-b312-473f-993c-eb95d5fa19dc",
       "title": "Тэнгэрийн Сумын Зорчигч",
@@ -18,8 +42,7 @@
       "source_url": "https://musicbrainz.org/release-group/622a1037-b312-473f-993c-eb95d5fa19dc",
       "video_id": "7EyiGzrFjKg",
       "video_checked_at": "2026-12-01T19:37:39.072Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Philippe JOUMARD"
+      "video_match_method": "automated_title_channel_match"
     },
     {
       "id": "d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
@@ -32,8 +55,31 @@
       "source_url": "https://musicbrainz.org/release-group/d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
       "video_id": "-ti_oQ1Nvwc",
       "video_checked_at": "2026-12-01T19:37:38.857Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Alarmists - Topic"
+      "video_match_method": "automated_title_channel_match"
+    },
+    {
+      "id": "fc3b3991-e46f-4fcc-ad45-603e5e2516f0",
+      "title": "The First Language",
+      "artist": "Alik Tarraf, Marina Tarraf,Marina Tarraf",
+      "release_date": "2026-12-01",
+      "country_code": "OTHER",
+      "country_name": "AE",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/fc3b3991-e46f-4fcc-ad45-603e5e2516f0",
+      "video_id": null,
+      "video_checked_at": "2026-12-03T00:46:05.267Z"
+    },
+    {
+      "id": "695494a3-d3fc-4cae-bc98-6babb2e8d510",
+      "title": "Hustle",
+      "artist": "Investor Guc",
+      "release_date": "2026-12-01",
+      "country_code": "OTHER",
+      "country_name": "NG",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/695494a3-d3fc-4cae-bc98-6babb2e8d510",
+      "video_id": null,
+      "video_checked_at": "2026-12-03T00:46:05.477Z"
     },
     {
       "id": "98b5d841-2e7d-4987-88e1-ec62113a6341",
@@ -46,34 +92,103 @@
       "source_url": "https://musicbrainz.org/release-group/98b5d841-2e7d-4987-88e1-ec62113a6341",
       "video_id": "PBNaBzfefb0",
       "video_checked_at": "2026-12-01T19:37:39.417Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Pea Melody"
+      "video_match_method": "automated_title_channel_match"
     },
     {
-      "id": "b797d4f3-2716-4e78-bf02-e5673506b51e",
-      "title": "Sleighed Tonight",
-      "artist": "Kev'Laa",
-      "release_date": "2026-11-28",
+      "id": "1ed75d7e-98a7-4376-bc0d-a30bbe10a5e8",
+      "title": "Out of My Mind",
+      "artist": "EVERYMAN",
+      "release_date": "2026-11-27",
       "country_code": "OTHER",
       "country_name": "GB",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/b797d4f3-2716-4e78-bf02-e5673506b51e",
-      "video_id": "5glyqbrqoYM",
-      "video_checked_at": "2026-12-01T19:37:39.754Z",
+      "source_url": "https://musicbrainz.org/release-group/1ed75d7e-98a7-4376-bc0d-a30bbe10a5e8",
+      "video_id": "P1EDzkORlUc",
+      "video_checked_at": "2026-12-03T00:46:05.853Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "Kev'Laa - Topic"
+      "video_channel": "EVERYMAN - Topic"
     },
     {
-      "id": "34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
-      "title": "からかた",
-      "artist": "tayumaya",
-      "release_date": "2026-11-28",
-      "country_code": "JP",
-      "country_name": "JP",
+      "id": "ffc93b76-9f07-48cd-b73e-84958c1f201f",
+      "title": "Humanity (Extended Mix)",
+      "artist": "widerberg & Triart",
+      "release_date": "2026-11-27",
+      "country_code": "OTHER",
+      "country_name": "TR",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
+      "source_url": "https://musicbrainz.org/release-group/ffc93b76-9f07-48cd-b73e-84958c1f201f",
+      "video_id": "rzv2wZnfzjE",
+      "video_checked_at": "2026-12-03T00:46:06.181Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "voizzmagazine"
+    },
+    {
+      "id": "d765143e-f548-494a-b9ce-390fa289a1c7",
+      "title": "LATE DIAGNOSIS",
+      "artist": "REDNECK",
+      "release_date": "2026-11-27",
+      "country_code": "US",
+      "country_name": "US",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/d765143e-f548-494a-b9ce-390fa289a1c7",
       "video_id": null,
-      "video_checked_at": "2026-12-01T19:37:38.636Z"
+      "video_checked_at": "2026-12-03T00:46:04.797Z"
+    },
+    {
+      "id": "1b7b4fd0-ed2e-48a0-b43f-5fe9c13338cc",
+      "title": "Safe...",
+      "artist": "Xenenra",
+      "release_date": "2026-11-27",
+      "country_code": "OTHER",
+      "country_name": "IT",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/1b7b4fd0-ed2e-48a0-b43f-5fe9c13338cc",
+      "video_id": "Zj2XFdzGuIM",
+      "video_checked_at": "2026-12-03T00:46:06.430Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Xenenra"
+    },
+    {
+      "id": "2e6f93c5-0b05-4cc5-841c-7ba7e1a9314a",
+      "title": "Do Frogs Know It's Christmas Time? (Radio Edit)",
+      "artist": "Trevor & The Pond Choir",
+      "release_date": "2026-11-27",
+      "country_code": "OTHER",
+      "country_name": "GB",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/2e6f93c5-0b05-4cc5-841c-7ba7e1a9314a",
+      "video_id": "AvhDNdF-0-E",
+      "video_checked_at": "2026-12-03T00:46:06.750Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Trevor & The Pond Choir - Topic"
+    },
+    {
+      "id": "4dbff8ef-e500-4dfa-a5d8-93b44f0bb01b",
+      "title": "Weißer Mann",
+      "artist": "UNGESCHÖNT",
+      "release_date": "2026-11-27",
+      "country_code": "OTHER",
+      "country_name": "DE",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/4dbff8ef-e500-4dfa-a5d8-93b44f0bb01b",
+      "video_id": "NdZVvoUva6w",
+      "video_checked_at": "2026-12-03T00:46:07.214Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "UNGESCHÖNT - Topic"
+    },
+    {
+      "id": "32aa9d06-513f-454c-a91e-aa92ff601a03",
+      "title": "O Holy Night (Instrumental and Acoustic)",
+      "artist": "Dawid's",
+      "release_date": "2026-11-27",
+      "country_code": "OTHER",
+      "country_name": "PL",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/32aa9d06-513f-454c-a91e-aa92ff601a03",
+      "video_id": "4RNojUuCD7E",
+      "video_checked_at": "2026-12-03T00:46:07.612Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Dawid's"
     }
   ]
 }
