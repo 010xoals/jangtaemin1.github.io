@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-03T00:46:07.612Z",
+  "generated_at": "2026-12-04T03:23:27.080Z",
   "range": {
-    "start": "2026-11-27",
-    "end": "2026-12-03"
+    "start": "2026-11-28",
+    "end": "2026-12-04"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
   "items": [
+    {
+      "id": "db5eeeee-b358-4396-8494-d868e905e3e7",
+      "title": "Beautifully Wicked",
+      "artist": "FIVE27",
+      "release_date": "2026-12-04",
+      "country_code": "OTHER",
+      "country_name": "CH",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/db5eeeee-b358-4396-8494-d868e905e3e7",
+      "video_id": null,
+      "video_checked_at": "2026-12-04T03:23:24.237Z"
+    },
+    {
+      "id": "c2537126-4bae-49e1-b16a-af3c1494f7a1",
+      "title": "Verpasste Worte",
+      "artist": "UNGESCHÖNT",
+      "release_date": "2026-12-04",
+      "country_code": "OTHER",
+      "country_name": "DE",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/c2537126-4bae-49e1-b16a-af3c1494f7a1",
+      "video_id": "4fZ555w3bCQ",
+      "video_checked_at": "2026-12-04T03:23:24.640Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "UNGESCHNTVEVO"
+    },
+    {
+      "id": "21dd230b-538e-49b9-b39a-a838084a473f",
+      "title": "Silent Wealth",
+      "artist": "Arkael Nûn",
+      "release_date": "2026-12-04",
+      "country_code": "OTHER",
+      "country_name": "FR",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/21dd230b-538e-49b9-b39a-a838084a473f",
+      "video_id": "ISLnBgh5ih8",
+      "video_checked_at": "2026-12-04T03:23:24.903Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Arkael Nûn - Topic"
+    },
     {
       "id": "bd378911-6f20-4841-b1aa-cd8ec01b65ce",
       "title": "Heads Will Roll (2012 version)",
@@ -17,19 +57,7 @@
       "source": "MusicBrainz",
       "source_url": "https://musicbrainz.org/release-group/bd378911-6f20-4841-b1aa-cd8ec01b65ce",
       "video_id": null,
-      "video_checked_at": "2026-12-03T00:46:05.023Z"
-    },
-    {
-      "id": "31fe39cd-2292-4fef-9564-e947ba28014b",
-      "title": "シュガーソルト / ハイメンテナンスガール",
-      "artist": "オーイシマサヨシ",
-      "release_date": "2026-12-02",
-      "country_code": "JP",
-      "country_name": "JP",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/31fe39cd-2292-4fef-9564-e947ba28014b",
-      "video_id": null,
-      "video_checked_at": "2026-12-03T00:46:04.491Z"
+      "video_checked_at": "2026-12-04T03:23:25.161Z"
     },
     {
       "id": "622a1037-b312-473f-993c-eb95d5fa19dc",
@@ -45,41 +73,44 @@
       "video_match_method": "automated_title_channel_match"
     },
     {
-      "id": "d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
-      "title": "Reptile Skin",
-      "artist": "Alarmists",
-      "release_date": "2026-12-01",
-      "country_code": "US",
-      "country_name": "US",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
-      "video_id": "-ti_oQ1Nvwc",
-      "video_checked_at": "2026-12-01T19:37:38.857Z",
-      "video_match_method": "automated_title_channel_match"
-    },
-    {
-      "id": "fc3b3991-e46f-4fcc-ad45-603e5e2516f0",
-      "title": "The First Language",
-      "artist": "Alik Tarraf, Marina Tarraf,Marina Tarraf",
+      "id": "d787beaf-88c9-4bdf-b092-b04d2a95abda",
+      "title": "Braintoz",
+      "artist": "Lynx IRL",
       "release_date": "2026-12-01",
       "country_code": "OTHER",
-      "country_name": "AE",
+      "country_name": "FR",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/fc3b3991-e46f-4fcc-ad45-603e5e2516f0",
-      "video_id": null,
-      "video_checked_at": "2026-12-03T00:46:05.267Z"
+      "source_url": "https://musicbrainz.org/release-group/d787beaf-88c9-4bdf-b092-b04d2a95abda",
+      "video_id": "7WO0-4Jq7dU",
+      "video_checked_at": "2026-12-04T03:23:25.478Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "lynx irl - Topic"
     },
     {
-      "id": "695494a3-d3fc-4cae-bc98-6babb2e8d510",
-      "title": "Hustle",
-      "artist": "Investor Guc",
+      "id": "e53688b6-02cc-4f90-bfb3-12b96926ee22",
+      "title": "Break the Doors",
+      "artist": "Matoy",
       "release_date": "2026-12-01",
       "country_code": "OTHER",
-      "country_name": "NG",
+      "country_name": "FR",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/695494a3-d3fc-4cae-bc98-6babb2e8d510",
+      "source_url": "https://musicbrainz.org/release-group/e53688b6-02cc-4f90-bfb3-12b96926ee22",
       "video_id": null,
-      "video_checked_at": "2026-12-03T00:46:05.477Z"
+      "video_checked_at": "2026-12-04T03:23:25.866Z"
+    },
+    {
+      "id": "b73827cc-bcb0-4573-9ee6-cd7668422713",
+      "title": "Happy New Year",
+      "artist": "FIVE27",
+      "release_date": "2026-11-30",
+      "country_code": "OTHER",
+      "country_name": "CH",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/b73827cc-bcb0-4573-9ee6-cd7668422713",
+      "video_id": "ErjkEvbezpI",
+      "video_checked_at": "2026-12-04T03:23:26.174Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "FIVE27 - Topic"
     },
     {
       "id": "98b5d841-2e7d-4987-88e1-ec62113a6341",
@@ -95,100 +126,44 @@
       "video_match_method": "automated_title_channel_match"
     },
     {
-      "id": "1ed75d7e-98a7-4376-bc0d-a30bbe10a5e8",
-      "title": "Out of My Mind",
-      "artist": "EVERYMAN",
-      "release_date": "2026-11-27",
+      "id": "3b08d30e-e9b6-4568-ac06-70792ae1dbca",
+      "title": "Blurry Vibe",
+      "artist": "Matoy",
+      "release_date": "2026-11-29",
+      "country_code": "OTHER",
+      "country_name": "FR",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/3b08d30e-e9b6-4568-ac06-70792ae1dbca",
+      "video_id": "_c_zw6eyUcA",
+      "video_checked_at": "2026-12-04T03:23:26.567Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "matoy"
+    },
+    {
+      "id": "c67e84f6-ae7f-441a-8a7f-d0b026278cc4",
+      "title": "Remember That Christmas",
+      "artist": "Dee Tee",
+      "release_date": "2026-11-28",
       "country_code": "OTHER",
       "country_name": "GB",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/1ed75d7e-98a7-4376-bc0d-a30bbe10a5e8",
-      "video_id": "P1EDzkORlUc",
-      "video_checked_at": "2026-12-03T00:46:05.853Z",
+      "source_url": "https://musicbrainz.org/release-group/c67e84f6-ae7f-441a-8a7f-d0b026278cc4",
+      "video_id": "0JMwvA1_hfA",
+      "video_checked_at": "2026-12-04T03:23:27.080Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "EVERYMAN - Topic"
+      "video_channel": "Dee Tee - Topic"
     },
     {
-      "id": "ffc93b76-9f07-48cd-b73e-84958c1f201f",
-      "title": "Humanity (Extended Mix)",
-      "artist": "widerberg & Triart",
-      "release_date": "2026-11-27",
-      "country_code": "OTHER",
-      "country_name": "TR",
+      "id": "34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
+      "title": "からかた",
+      "artist": "tayumaya",
+      "release_date": "2026-11-28",
+      "country_code": "JP",
+      "country_name": "JP",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/ffc93b76-9f07-48cd-b73e-84958c1f201f",
-      "video_id": "rzv2wZnfzjE",
-      "video_checked_at": "2026-12-03T00:46:06.181Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "voizzmagazine"
-    },
-    {
-      "id": "d765143e-f548-494a-b9ce-390fa289a1c7",
-      "title": "LATE DIAGNOSIS",
-      "artist": "REDNECK",
-      "release_date": "2026-11-27",
-      "country_code": "US",
-      "country_name": "US",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/d765143e-f548-494a-b9ce-390fa289a1c7",
+      "source_url": "https://musicbrainz.org/release-group/34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
       "video_id": null,
-      "video_checked_at": "2026-12-03T00:46:04.797Z"
-    },
-    {
-      "id": "1b7b4fd0-ed2e-48a0-b43f-5fe9c13338cc",
-      "title": "Safe...",
-      "artist": "Xenenra",
-      "release_date": "2026-11-27",
-      "country_code": "OTHER",
-      "country_name": "IT",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/1b7b4fd0-ed2e-48a0-b43f-5fe9c13338cc",
-      "video_id": "Zj2XFdzGuIM",
-      "video_checked_at": "2026-12-03T00:46:06.430Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Xenenra"
-    },
-    {
-      "id": "2e6f93c5-0b05-4cc5-841c-7ba7e1a9314a",
-      "title": "Do Frogs Know It's Christmas Time? (Radio Edit)",
-      "artist": "Trevor & The Pond Choir",
-      "release_date": "2026-11-27",
-      "country_code": "OTHER",
-      "country_name": "GB",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/2e6f93c5-0b05-4cc5-841c-7ba7e1a9314a",
-      "video_id": "AvhDNdF-0-E",
-      "video_checked_at": "2026-12-03T00:46:06.750Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Trevor & The Pond Choir - Topic"
-    },
-    {
-      "id": "4dbff8ef-e500-4dfa-a5d8-93b44f0bb01b",
-      "title": "Weißer Mann",
-      "artist": "UNGESCHÖNT",
-      "release_date": "2026-11-27",
-      "country_code": "OTHER",
-      "country_name": "DE",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/4dbff8ef-e500-4dfa-a5d8-93b44f0bb01b",
-      "video_id": "NdZVvoUva6w",
-      "video_checked_at": "2026-12-03T00:46:07.214Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "UNGESCHÖNT - Topic"
-    },
-    {
-      "id": "32aa9d06-513f-454c-a91e-aa92ff601a03",
-      "title": "O Holy Night (Instrumental and Acoustic)",
-      "artist": "Dawid's",
-      "release_date": "2026-11-27",
-      "country_code": "OTHER",
-      "country_name": "PL",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/32aa9d06-513f-454c-a91e-aa92ff601a03",
-      "video_id": "4RNojUuCD7E",
-      "video_checked_at": "2026-12-03T00:46:07.612Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Dawid's"
+      "video_checked_at": "2026-12-04T03:23:24.060Z"
     }
   ]
 }
