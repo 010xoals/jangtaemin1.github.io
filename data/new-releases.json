@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-04T03:23:27.080Z",
+  "generated_at": "2026-12-05T10:58:16.209Z",
   "range": {
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "start": "2026-11-29",
+    "end": "2026-12-05"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
   "items": [
+    {
+      "id": "0aba4461-f99f-4778-9a97-edf14486a1c6",
+      "title": "Un-F*k This F*kt Up Christmas",
+      "artist": "Tracy Bonham",
+      "release_date": "2026-12-05",
+      "country_code": "US",
+      "country_name": "US",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/0aba4461-f99f-4778-9a97-edf14486a1c6",
+      "video_id": "HvyqqLSQsUo",
+      "video_checked_at": "2026-12-05T10:58:12.954Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Tracy Bonham - Topic"
+    },
+    {
+      "id": "152f934e-a09c-4ed9-a361-ff74f368ed6f",
+      "title": "Darth Hel (Acid Corruption)",
+      "artist": "Kev'Laa",
+      "release_date": "2026-12-04",
+      "country_code": "OTHER",
+      "country_name": "GB",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/152f934e-a09c-4ed9-a361-ff74f368ed6f",
+      "video_id": "2p8HNGsvN3Y",
+      "video_checked_at": "2026-12-05T10:58:13.266Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Kev'Laa - Topic"
+    },
+    {
+      "id": "0f977feb-c7c3-41c0-9c3f-21d6dd7c251e",
+      "title": "Angel",
+      "artist": "King Gizzard & The Lizard Wizard",
+      "release_date": "2026-12-04",
+      "country_code": "OTHER",
+      "country_name": "AU",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/0f977feb-c7c3-41c0-9c3f-21d6dd7c251e",
+      "video_id": null,
+      "video_checked_at": "2026-12-05T10:58:13.822Z"
+    },
     {
       "id": "db5eeeee-b358-4396-8494-d868e905e3e7",
       "title": "Beautifully Wicked",
@@ -16,36 +56,10 @@
       "country_name": "CH",
       "source": "MusicBrainz",
       "source_url": "https://musicbrainz.org/release-group/db5eeeee-b358-4396-8494-d868e905e3e7",
-      "video_id": null,
-      "video_checked_at": "2026-12-04T03:23:24.237Z"
-    },
-    {
-      "id": "c2537126-4bae-49e1-b16a-af3c1494f7a1",
-      "title": "Verpasste Worte",
-      "artist": "UNGESCHÖNT",
-      "release_date": "2026-12-04",
-      "country_code": "OTHER",
-      "country_name": "DE",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/c2537126-4bae-49e1-b16a-af3c1494f7a1",
-      "video_id": "4fZ555w3bCQ",
-      "video_checked_at": "2026-12-04T03:23:24.640Z",
+      "video_id": "5LWS13Xi79k",
+      "video_checked_at": "2026-12-05T10:58:14.408Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "UNGESCHNTVEVO"
-    },
-    {
-      "id": "21dd230b-538e-49b9-b39a-a838084a473f",
-      "title": "Silent Wealth",
-      "artist": "Arkael Nûn",
-      "release_date": "2026-12-04",
-      "country_code": "OTHER",
-      "country_name": "FR",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/21dd230b-538e-49b9-b39a-a838084a473f",
-      "video_id": "ISLnBgh5ih8",
-      "video_checked_at": "2026-12-04T03:23:24.903Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Arkael Nûn - Topic"
+      "video_channel": "FIVE27 - Topic"
     },
     {
       "id": "bd378911-6f20-4841-b1aa-cd8ec01b65ce",
@@ -57,60 +71,101 @@
       "source": "MusicBrainz",
       "source_url": "https://musicbrainz.org/release-group/bd378911-6f20-4841-b1aa-cd8ec01b65ce",
       "video_id": null,
-      "video_checked_at": "2026-12-04T03:23:25.161Z"
+      "video_checked_at": "2026-12-05T10:58:15.020Z"
     },
     {
-      "id": "622a1037-b312-473f-993c-eb95d5fa19dc",
-      "title": "Тэнгэрийн Сумын Зорчигч",
-      "artist": "Philippe JOUMARD",
-      "release_date": "2026-12-02",
-      "country_code": "OTHER",
-      "country_name": "FR",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/622a1037-b312-473f-993c-eb95d5fa19dc",
-      "video_id": "7EyiGzrFjKg",
-      "video_checked_at": "2026-12-01T19:37:39.072Z",
-      "video_match_method": "automated_title_channel_match"
-    },
-    {
-      "id": "d787beaf-88c9-4bdf-b092-b04d2a95abda",
-      "title": "Braintoz",
-      "artist": "Lynx IRL",
+      "id": "d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
+      "title": "Reptile Skin",
+      "artist": "Alarmists",
       "release_date": "2026-12-01",
-      "country_code": "OTHER",
-      "country_name": "FR",
+      "country_code": "US",
+      "country_name": "US",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/d787beaf-88c9-4bdf-b092-b04d2a95abda",
-      "video_id": "7WO0-4Jq7dU",
-      "video_checked_at": "2026-12-04T03:23:25.478Z",
+      "source_url": "https://musicbrainz.org/release-group/d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
+      "video_id": "-ti_oQ1Nvwc",
+      "video_checked_at": "2026-12-05T10:58:13.554Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "lynx irl - Topic"
+      "video_channel": "Alarmists - Topic"
     },
     {
-      "id": "e53688b6-02cc-4f90-bfb3-12b96926ee22",
-      "title": "Break the Doors",
-      "artist": "Matoy",
+      "id": "695494a3-d3fc-4cae-bc98-6babb2e8d510",
+      "title": "Hustle",
+      "artist": "Investor Guc",
       "release_date": "2026-12-01",
       "country_code": "OTHER",
-      "country_name": "FR",
+      "country_name": "NG",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/e53688b6-02cc-4f90-bfb3-12b96926ee22",
+      "source_url": "https://musicbrainz.org/release-group/695494a3-d3fc-4cae-bc98-6babb2e8d510",
       "video_id": null,
-      "video_checked_at": "2026-12-04T03:23:25.866Z"
+      "video_checked_at": "2026-12-05T10:58:15.406Z"
     },
     {
-      "id": "b73827cc-bcb0-4573-9ee6-cd7668422713",
-      "title": "Happy New Year",
-      "artist": "FIVE27",
-      "release_date": "2026-11-30",
+      "id": "2f3b16c8-4e1b-4ae6-9335-e26c5aef07bc",
+      "title": "Party Never Stop (Tomato Slice)",
+      "artist": "Farang Zoo",
+      "release_date": "2026-12-01",
       "country_code": "OTHER",
-      "country_name": "CH",
+      "country_name": "TH",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/b73827cc-bcb0-4573-9ee6-cd7668422713",
-      "video_id": "ErjkEvbezpI",
-      "video_checked_at": "2026-12-04T03:23:26.174Z",
+      "source_url": "https://musicbrainz.org/release-group/2f3b16c8-4e1b-4ae6-9335-e26c5aef07bc",
+      "video_id": "qeVPhOAAY4E",
+      "video_checked_at": "2026-12-05T10:58:15.692Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "FIVE27 - Topic"
+      "video_channel": "Farang Zoo - Topic"
+    },
+    {
+      "id": "0150051c-3a2e-4e36-a867-bb6ffc4ad09d",
+      "title": "20261201A",
+      "artist": "1911ATNL",
+      "release_date": "2026-12-01",
+      "country_code": "OTHER",
+      "country_name": "PL",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/0150051c-3a2e-4e36-a867-bb6ffc4ad09d",
+      "video_id": null,
+      "video_checked_at": "2026-12-05T10:58:15.855Z"
+    },
+    {
+      "id": "accf7655-6919-4322-a843-c1720cade5fe",
+      "title": "Impermanence",
+      "artist": "Moshion",
+      "release_date": "2026-12-01",
+      "country_code": "OTHER",
+      "country_name": "RO",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/accf7655-6919-4322-a843-c1720cade5fe",
+      "video_id": "Fg1HfQSvoqU",
+      "video_checked_at": "2026-12-05T10:58:16.209Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Moshion"
+    },
+    {
+      "id": "6023b508-8c4f-4bb8-bd8f-cd4afb7e70ce",
+      "title": "Upon Bleeding Altars",
+      "artist": "Embodied Torment",
+      "release_date": "2026-12-01",
+      "country_code": "US",
+      "country_name": "US",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/6023b508-8c4f-4bb8-bd8f-cd4afb7e70ce",
+      "video_id": "2sGtsI5mri0",
+      "video_checked_at": "2026-12-05T10:58:14.149Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Embodied Torment - Topic"
+    },
+    {
+      "id": "ffcf5e95-8371-499c-b014-6b68db35eee4",
+      "title": "Neon Afterlife (A Shoreline Dream Remix)",
+      "artist": "The Julies",
+      "release_date": "2026-12-01",
+      "country_code": "US",
+      "country_name": "US",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/ffcf5e95-8371-499c-b014-6b68db35eee4",
+      "video_id": "urUZDCgmaBg",
+      "video_checked_at": "2026-12-05T10:58:14.684Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "The Julies - Topic"
     },
     {
       "id": "98b5d841-2e7d-4987-88e1-ec62113a6341",
@@ -136,34 +191,7 @@
       "source_url": "https://musicbrainz.org/release-group/3b08d30e-e9b6-4568-ac06-70792ae1dbca",
       "video_id": "_c_zw6eyUcA",
       "video_checked_at": "2026-12-04T03:23:26.567Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "matoy"
-    },
-    {
-      "id": "c67e84f6-ae7f-441a-8a7f-d0b026278cc4",
-      "title": "Remember That Christmas",
-      "artist": "Dee Tee",
-      "release_date": "2026-11-28",
-      "country_code": "OTHER",
-      "country_name": "GB",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/c67e84f6-ae7f-441a-8a7f-d0b026278cc4",
-      "video_id": "0JMwvA1_hfA",
-      "video_checked_at": "2026-12-04T03:23:27.080Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Dee Tee - Topic"
-    },
-    {
-      "id": "34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
-      "title": "からかた",
-      "artist": "tayumaya",
-      "release_date": "2026-11-28",
-      "country_code": "JP",
-      "country_name": "JP",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/34cc7d6e-7d7e-4c10-a622-7e71cb189db0",
-      "video_id": null,
-      "video_checked_at": "2026-12-04T03:23:24.060Z"
+      "video_match_method": "automated_title_channel_match"
     }
   ]
 }
