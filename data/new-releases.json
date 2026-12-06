@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T10:58:16.209Z",
+  "generated_at": "2026-12-06T10:38:50.473Z",
   "range": {
-    "start": "2026-11-29",
-    "end": "2026-12-05"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
@@ -18,48 +18,21 @@
       "source_url": "https://musicbrainz.org/release-group/0aba4461-f99f-4778-9a97-edf14486a1c6",
       "video_id": "HvyqqLSQsUo",
       "video_checked_at": "2026-12-05T10:58:12.954Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Tracy Bonham - Topic"
+      "video_match_method": "automated_title_channel_match"
     },
     {
-      "id": "152f934e-a09c-4ed9-a361-ff74f368ed6f",
-      "title": "Darth Hel (Acid Corruption)",
-      "artist": "Kev'Laa",
+      "id": "c2537126-4bae-49e1-b16a-af3c1494f7a1",
+      "title": "Verpasste Worte",
+      "artist": "UNGESCHÖNT",
       "release_date": "2026-12-04",
       "country_code": "OTHER",
-      "country_name": "GB",
+      "country_name": "DE",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/152f934e-a09c-4ed9-a361-ff74f368ed6f",
-      "video_id": "2p8HNGsvN3Y",
-      "video_checked_at": "2026-12-05T10:58:13.266Z",
+      "source_url": "https://musicbrainz.org/release-group/c2537126-4bae-49e1-b16a-af3c1494f7a1",
+      "video_id": "4fZ555w3bCQ",
+      "video_checked_at": "2026-12-06T10:38:49.897Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "Kev'Laa - Topic"
-    },
-    {
-      "id": "0f977feb-c7c3-41c0-9c3f-21d6dd7c251e",
-      "title": "Angel",
-      "artist": "King Gizzard & The Lizard Wizard",
-      "release_date": "2026-12-04",
-      "country_code": "OTHER",
-      "country_name": "AU",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/0f977feb-c7c3-41c0-9c3f-21d6dd7c251e",
-      "video_id": null,
-      "video_checked_at": "2026-12-05T10:58:13.822Z"
-    },
-    {
-      "id": "db5eeeee-b358-4396-8494-d868e905e3e7",
-      "title": "Beautifully Wicked",
-      "artist": "FIVE27",
-      "release_date": "2026-12-04",
-      "country_code": "OTHER",
-      "country_name": "CH",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/db5eeeee-b358-4396-8494-d868e905e3e7",
-      "video_id": "5LWS13Xi79k",
-      "video_checked_at": "2026-12-05T10:58:14.408Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "FIVE27 - Topic"
+      "video_channel": "UNGESCHNTVEVO"
     },
     {
       "id": "bd378911-6f20-4841-b1aa-cd8ec01b65ce",
@@ -74,98 +47,32 @@
       "video_checked_at": "2026-12-05T10:58:15.020Z"
     },
     {
-      "id": "d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
-      "title": "Reptile Skin",
-      "artist": "Alarmists",
-      "release_date": "2026-12-01",
-      "country_code": "US",
-      "country_name": "US",
+      "id": "6fd84185-a0c2-4e59-9826-029c57a74f5a",
+      "title": "PASKO NOONG BATA PA TAYO",
+      "artist": "iSurge Music",
+      "release_date": "2026-12-02",
+      "country_code": "OTHER",
+      "country_name": "PH",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/d494fa4b-8e76-4f9c-885a-eb5383e4ceef",
-      "video_id": "-ti_oQ1Nvwc",
-      "video_checked_at": "2026-12-05T10:58:13.554Z",
+      "source_url": "https://musicbrainz.org/release-group/6fd84185-a0c2-4e59-9826-029c57a74f5a",
+      "video_id": "pBPGcFDs1hw",
+      "video_checked_at": "2026-12-06T10:38:50.191Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "Alarmists - Topic"
+      "video_channel": "iSurge Music"
     },
     {
-      "id": "695494a3-d3fc-4cae-bc98-6babb2e8d510",
-      "title": "Hustle",
-      "artist": "Investor Guc",
+      "id": "d787beaf-88c9-4bdf-b092-b04d2a95abda",
+      "title": "Braintoz",
+      "artist": "Lynx IRL",
       "release_date": "2026-12-01",
       "country_code": "OTHER",
-      "country_name": "NG",
+      "country_name": "FR",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/695494a3-d3fc-4cae-bc98-6babb2e8d510",
-      "video_id": null,
-      "video_checked_at": "2026-12-05T10:58:15.406Z"
-    },
-    {
-      "id": "2f3b16c8-4e1b-4ae6-9335-e26c5aef07bc",
-      "title": "Party Never Stop (Tomato Slice)",
-      "artist": "Farang Zoo",
-      "release_date": "2026-12-01",
-      "country_code": "OTHER",
-      "country_name": "TH",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/2f3b16c8-4e1b-4ae6-9335-e26c5aef07bc",
-      "video_id": "qeVPhOAAY4E",
-      "video_checked_at": "2026-12-05T10:58:15.692Z",
+      "source_url": "https://musicbrainz.org/release-group/d787beaf-88c9-4bdf-b092-b04d2a95abda",
+      "video_id": "7WO0-4Jq7dU",
+      "video_checked_at": "2026-12-06T10:38:50.473Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "Farang Zoo - Topic"
-    },
-    {
-      "id": "0150051c-3a2e-4e36-a867-bb6ffc4ad09d",
-      "title": "20261201A",
-      "artist": "1911ATNL",
-      "release_date": "2026-12-01",
-      "country_code": "OTHER",
-      "country_name": "PL",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/0150051c-3a2e-4e36-a867-bb6ffc4ad09d",
-      "video_id": null,
-      "video_checked_at": "2026-12-05T10:58:15.855Z"
-    },
-    {
-      "id": "accf7655-6919-4322-a843-c1720cade5fe",
-      "title": "Impermanence",
-      "artist": "Moshion",
-      "release_date": "2026-12-01",
-      "country_code": "OTHER",
-      "country_name": "RO",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/accf7655-6919-4322-a843-c1720cade5fe",
-      "video_id": "Fg1HfQSvoqU",
-      "video_checked_at": "2026-12-05T10:58:16.209Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Moshion"
-    },
-    {
-      "id": "6023b508-8c4f-4bb8-bd8f-cd4afb7e70ce",
-      "title": "Upon Bleeding Altars",
-      "artist": "Embodied Torment",
-      "release_date": "2026-12-01",
-      "country_code": "US",
-      "country_name": "US",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/6023b508-8c4f-4bb8-bd8f-cd4afb7e70ce",
-      "video_id": "2sGtsI5mri0",
-      "video_checked_at": "2026-12-05T10:58:14.149Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Embodied Torment - Topic"
-    },
-    {
-      "id": "ffcf5e95-8371-499c-b014-6b68db35eee4",
-      "title": "Neon Afterlife (A Shoreline Dream Remix)",
-      "artist": "The Julies",
-      "release_date": "2026-12-01",
-      "country_code": "US",
-      "country_name": "US",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/ffcf5e95-8371-499c-b014-6b68db35eee4",
-      "video_id": "urUZDCgmaBg",
-      "video_checked_at": "2026-12-05T10:58:14.684Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "The Julies - Topic"
+      "video_channel": "lynx irl - Topic"
     },
     {
       "id": "98b5d841-2e7d-4987-88e1-ec62113a6341",
@@ -178,19 +85,6 @@
       "source_url": "https://musicbrainz.org/release-group/98b5d841-2e7d-4987-88e1-ec62113a6341",
       "video_id": "PBNaBzfefb0",
       "video_checked_at": "2026-12-01T19:37:39.417Z",
-      "video_match_method": "automated_title_channel_match"
-    },
-    {
-      "id": "3b08d30e-e9b6-4568-ac06-70792ae1dbca",
-      "title": "Blurry Vibe",
-      "artist": "Matoy",
-      "release_date": "2026-11-29",
-      "country_code": "OTHER",
-      "country_name": "FR",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/3b08d30e-e9b6-4568-ac06-70792ae1dbca",
-      "video_id": "_c_zw6eyUcA",
-      "video_checked_at": "2026-12-04T03:23:26.567Z",
       "video_match_method": "automated_title_channel_match"
     }
   ]
