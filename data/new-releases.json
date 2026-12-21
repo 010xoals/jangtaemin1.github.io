@@ -1,91 +1,51 @@
 {
-  "generated_at": "2026-12-06T10:38:50.473Z",
+  "generated_at": "2026-12-21T09:16:32.004Z",
   "range": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
   "items": [
     {
-      "id": "0aba4461-f99f-4778-9a97-edf14486a1c6",
-      "title": "Un-F*k This F*kt Up Christmas",
-      "artist": "Tracy Bonham",
-      "release_date": "2026-12-05",
-      "country_code": "US",
-      "country_name": "US",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/0aba4461-f99f-4778-9a97-edf14486a1c6",
-      "video_id": "HvyqqLSQsUo",
-      "video_checked_at": "2026-12-05T10:58:12.954Z",
-      "video_match_method": "automated_title_channel_match"
-    },
-    {
-      "id": "c2537126-4bae-49e1-b16a-af3c1494f7a1",
-      "title": "Verpasste Worte",
-      "artist": "UNGESCHÖNT",
-      "release_date": "2026-12-04",
+      "id": "f71f4303-76ed-426a-bb97-fe3350a047d9",
+      "title": "Dieu Est Bon",
+      "artist": "SAINT-CYR DE DIEU & GWAR SEE GEL",
+      "release_date": "2026-12-20",
       "country_code": "OTHER",
-      "country_name": "DE",
+      "country_name": "CF",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/c2537126-4bae-49e1-b16a-af3c1494f7a1",
-      "video_id": "4fZ555w3bCQ",
-      "video_checked_at": "2026-12-06T10:38:49.897Z",
+      "source_url": "https://musicbrainz.org/release-group/f71f4303-76ed-426a-bb97-fe3350a047d9",
+      "video_id": "9jwRXUCgA8s",
+      "video_checked_at": "2026-12-21T09:16:31.496Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "UNGESCHNTVEVO"
+      "video_channel": "Saint-Cyr de Dieu"
     },
     {
-      "id": "bd378911-6f20-4841-b1aa-cd8ec01b65ce",
-      "title": "Heads Will Roll (2012 version)",
-      "artist": "Lagrima Negra",
-      "release_date": "2026-12-03",
+      "id": "505f7676-65c1-46af-9bf2-6ab09bf96d92",
+      "title": "Chameleon",
+      "artist": "Pallets For A Bed",
+      "release_date": "2026-12-18",
       "country_code": "OTHER",
-      "country_name": "BR",
+      "country_name": "GB",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/bd378911-6f20-4841-b1aa-cd8ec01b65ce",
+      "source_url": "https://musicbrainz.org/release-group/505f7676-65c1-46af-9bf2-6ab09bf96d92",
+      "video_id": "gD0jkfoX0k0",
+      "video_checked_at": "2026-12-21T09:16:31.792Z",
+      "video_match_method": "automated_title_channel_match",
+      "video_channel": "Pallets For A Bed - Topic"
+    },
+    {
+      "id": "e1a4248b-d90a-4af1-af63-81b7b1af1731",
+      "title": "Kennen kunnen kannen",
+      "artist": "TGK",
+      "release_date": "2026-12-16",
+      "country_code": "OTHER",
+      "country_name": "NL",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/e1a4248b-d90a-4af1-af63-81b7b1af1731",
       "video_id": null,
-      "video_checked_at": "2026-12-05T10:58:15.020Z"
-    },
-    {
-      "id": "6fd84185-a0c2-4e59-9826-029c57a74f5a",
-      "title": "PASKO NOONG BATA PA TAYO",
-      "artist": "iSurge Music",
-      "release_date": "2026-12-02",
-      "country_code": "OTHER",
-      "country_name": "PH",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/6fd84185-a0c2-4e59-9826-029c57a74f5a",
-      "video_id": "pBPGcFDs1hw",
-      "video_checked_at": "2026-12-06T10:38:50.191Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "iSurge Music"
-    },
-    {
-      "id": "d787beaf-88c9-4bdf-b092-b04d2a95abda",
-      "title": "Braintoz",
-      "artist": "Lynx IRL",
-      "release_date": "2026-12-01",
-      "country_code": "OTHER",
-      "country_name": "FR",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/d787beaf-88c9-4bdf-b092-b04d2a95abda",
-      "video_id": "7WO0-4Jq7dU",
-      "video_checked_at": "2026-12-06T10:38:50.473Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "lynx irl - Topic"
-    },
-    {
-      "id": "98b5d841-2e7d-4987-88e1-ec62113a6341",
-      "title": "A Touch of Happiness",
-      "artist": "PEA MELODY",
-      "release_date": "2026-11-30",
-      "country_code": "OTHER",
-      "country_name": "ES",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/98b5d841-2e7d-4987-88e1-ec62113a6341",
-      "video_id": "PBNaBzfefb0",
-      "video_checked_at": "2026-12-01T19:37:39.417Z",
-      "video_match_method": "automated_title_channel_match"
+      "video_checked_at": "2026-12-21T09:16:32.004Z"
     }
   ]
 }
