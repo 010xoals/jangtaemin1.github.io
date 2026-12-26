@@ -1,51 +1,49 @@
 {
-  "generated_at": "2026-12-21T09:16:32.004Z",
+  "generated_at": "2026-12-26T08:51:53.856Z",
   "range": {
-    "start": "2026-12-15",
-    "end": "2026-12-21"
+    "start": "2026-12-20",
+    "end": "2026-12-26"
   },
   "source": "MusicBrainz release groups (singles)",
   "country_basis": "MusicBrainz artist country, not guaranteed activity location",
   "items": [
     {
-      "id": "f71f4303-76ed-426a-bb97-fe3350a047d9",
-      "title": "Dieu Est Bon",
-      "artist": "SAINT-CYR DE DIEU & GWAR SEE GEL",
-      "release_date": "2026-12-20",
-      "country_code": "OTHER",
-      "country_name": "CF",
-      "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/f71f4303-76ed-426a-bb97-fe3350a047d9",
-      "video_id": "9jwRXUCgA8s",
-      "video_checked_at": "2026-12-21T09:16:31.496Z",
-      "video_match_method": "automated_title_channel_match",
-      "video_channel": "Saint-Cyr de Dieu"
-    },
-    {
-      "id": "505f7676-65c1-46af-9bf2-6ab09bf96d92",
-      "title": "Chameleon",
-      "artist": "Pallets For A Bed",
-      "release_date": "2026-12-18",
+      "id": "fe8f78f1-4846-4fc2-bf08-8e15cd8ef3be",
+      "title": "New Year Heights",
+      "artist": "Dee Tee",
+      "release_date": "2026-12-25",
       "country_code": "OTHER",
       "country_name": "GB",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/505f7676-65c1-46af-9bf2-6ab09bf96d92",
-      "video_id": "gD0jkfoX0k0",
-      "video_checked_at": "2026-12-21T09:16:31.792Z",
+      "source_url": "https://musicbrainz.org/release-group/fe8f78f1-4846-4fc2-bf08-8e15cd8ef3be",
+      "video_id": "QGuTf_a5-Z0",
+      "video_checked_at": "2026-12-26T08:51:53.668Z",
       "video_match_method": "automated_title_channel_match",
-      "video_channel": "Pallets For A Bed - Topic"
+      "video_channel": "Dee Tee - Topic"
     },
     {
-      "id": "e1a4248b-d90a-4af1-af63-81b7b1af1731",
-      "title": "Kennen kunnen kannen",
-      "artist": "TGK",
-      "release_date": "2026-12-16",
+      "id": "11f61942-2059-4cf4-a7c9-14c7f32ac0ad",
+      "title": "Pole Position",
+      "artist": "R J Deamer",
+      "release_date": "2026-12-24",
       "country_code": "OTHER",
-      "country_name": "NL",
+      "country_name": "GB",
       "source": "MusicBrainz",
-      "source_url": "https://musicbrainz.org/release-group/e1a4248b-d90a-4af1-af63-81b7b1af1731",
+      "source_url": "https://musicbrainz.org/release-group/11f61942-2059-4cf4-a7c9-14c7f32ac0ad",
       "video_id": null,
-      "video_checked_at": "2026-12-21T09:16:32.004Z"
+      "video_checked_at": "2026-12-26T08:51:53.856Z"
+    },
+    {
+      "id": "3d951aef-66c9-400c-b0fb-8d3bae26ab21",
+      "title": "旅 (single ver.)",
+      "artist": "SYAYOS",
+      "release_date": "2026-12-23",
+      "country_code": "JP",
+      "country_name": "JP",
+      "source": "MusicBrainz",
+      "source_url": "https://musicbrainz.org/release-group/3d951aef-66c9-400c-b0fb-8d3bae26ab21",
+      "video_id": null,
+      "video_checked_at": "2026-12-26T08:51:53.351Z"
     }
   ]
 }
